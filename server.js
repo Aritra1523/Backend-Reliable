@@ -7,7 +7,7 @@ async function startServer() {
   await connectDatabase();
 
   const server = app.listen(env.PORT, () => {
-    console.log(`AgencyFlow server running on http://localhost:${env.PORT} (${env.NODE_ENV})`);
+    console.log(`BEESIDE server running on http://localhost:${env.PORT} (${env.NODE_ENV})`);
   });
 
   const shutdown = async (signal) => {

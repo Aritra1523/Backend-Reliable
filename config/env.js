@@ -11,7 +11,7 @@ const envSchema = z.object({
   MONGODB_URI: z
     .string()
     .min(1, "MONGODB_URI is required")
-    .default(isTest ? "mongodb://127.0.0.1:27017/agencyflow_test" : ""),
+    .default(isTest ? "mongodb://127.0.0.1:27017/BEESIDE_test" : ""),
   JWT_SECRET: z
     .string()
     .min(16, "JWT_SECRET must be at least 16 characters long")

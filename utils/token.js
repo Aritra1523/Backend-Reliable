@@ -1,7 +1,7 @@
 import jwt from "jsonwebtoken";
 import { env } from "../config/env.js";
 
-export const AUTH_COOKIE_NAME = "agencyflow_token";
+export const AUTH_COOKIE_NAME = "BEESIDE_token";
 
 export function signAccessToken(user) {
   return jwt.sign(

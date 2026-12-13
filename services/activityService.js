@@ -25,7 +25,7 @@ export async function createNotification({
     if (sendEmailCopy) {
       const user = await User.findById(recipient).select("email notificationPrefs status");
       if (user && user.status === "Active" && user.notificationPrefs?.emailAlerts !== false) {
-        await sendEmail({ to: user.email, subject: `[AgencyFlow] ${title}`, text: message });
+        await sendEmail({ to: user.email, subject: `[BEESIDE] ${title}`, text: message });
       }
     }
     return notification;

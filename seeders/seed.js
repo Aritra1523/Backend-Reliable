@@ -44,16 +44,16 @@ async function seedDatabase() {
   // 1. Seed 10 Fictional Employees (including Admin, Manager, Developer demo accounts)
   console.log("Seeding 10 employees...");
   const employeeSpecs = [
-    { name: "Aarav Mehta", email: "admin@agencyflow.io", role: "admin", designation: "Founder & Managing Director", department: "Leadership", phone: "+1 (415) 555-0101", joiningDate: monthsAgo(30, 10) },
-    { name: "Priya Nair", email: "manager@agencyflow.io", role: "manager", designation: "Senior Project Manager", department: "Delivery", phone: "+1 (415) 555-0102", joiningDate: monthsAgo(24, 5) },
-    { name: "Liam Carter", email: "dev@agencyflow.io", role: "developer", designation: "Full-Stack Engineer", department: "Engineering", phone: "+1 (415) 555-0103", joiningDate: monthsAgo(18, 12) },
-    { name: "Marcus Brooks", email: "marcus@agencyflow.io", role: "manager", designation: "Technical Account Manager", department: "Sales & CRM", phone: "+1 (415) 555-0104", joiningDate: monthsAgo(20, 3) },
-    { name: "Rohan Kulkarni", email: "rohan@agencyflow.io", role: "developer", designation: "Frontend Engineer", department: "Engineering", phone: "+1 (415) 555-0105", joiningDate: monthsAgo(15, 19) },
-    { name: "Elena Rostova", email: "elena@agencyflow.io", role: "developer", designation: "UI/UX Product Designer", department: "Design", phone: "+1 (415) 555-0106", joiningDate: monthsAgo(14, 1) },
-    { name: "Noah Patel", email: "noah@agencyflow.io", role: "developer", designation: "Backend Node.js Engineer", department: "Engineering", phone: "+1 (415) 555-0107", joiningDate: monthsAgo(12, 8) },
-    { name: "Chloe Tan", email: "chloe@agencyflow.io", role: "developer", designation: "QA Automation Engineer", department: "QA & DevOps", phone: "+1 (415) 555-0108", joiningDate: monthsAgo(11, 22) },
-    { name: "Vikram Sen", email: "vikram@agencyflow.io", role: "developer", designation: "Cloud & DevOps Engineer", department: "QA & DevOps", phone: "+1 (415) 555-0109", joiningDate: monthsAgo(9, 14) },
-    { name: "Sofia Alvarez", email: "sofia@agencyflow.io", role: "manager", designation: "Delivery Lead", department: "Delivery", phone: "+1 (415) 555-0110", joiningDate: monthsAgo(16, 4) },
+    { name: "Aarav Mehta", email: "admin@BEESIDE.io", role: "admin", designation: "Founder & Managing Director", department: "Leadership", phone: "+1 (415) 555-0101", joiningDate: monthsAgo(30, 10) },
+    { name: "Priya Nair", email: "manager@BEESIDE.io", role: "manager", designation: "Senior Project Manager", department: "Delivery", phone: "+1 (415) 555-0102", joiningDate: monthsAgo(24, 5) },
+    { name: "Liam Carter", email: "dev@BEESIDE.io", role: "developer", designation: "Full-Stack Engineer", department: "Engineering", phone: "+1 (415) 555-0103", joiningDate: monthsAgo(18, 12) },
+    { name: "Marcus Brooks", email: "marcus@BEESIDE.io", role: "manager", designation: "Technical Account Manager", department: "Sales & CRM", phone: "+1 (415) 555-0104", joiningDate: monthsAgo(20, 3) },
+    { name: "Rohan Kulkarni", email: "rohan@BEESIDE.io", role: "developer", designation: "Frontend Engineer", department: "Engineering", phone: "+1 (415) 555-0105", joiningDate: monthsAgo(15, 19) },
+    { name: "Elena Rostova", email: "elena@BEESIDE.io", role: "developer", designation: "UI/UX Product Designer", department: "Design", phone: "+1 (415) 555-0106", joiningDate: monthsAgo(14, 1) },
+    { name: "Noah Patel", email: "noah@BEESIDE.io", role: "developer", designation: "Backend Node.js Engineer", department: "Engineering", phone: "+1 (415) 555-0107", joiningDate: monthsAgo(12, 8) },
+    { name: "Chloe Tan", email: "chloe@BEESIDE.io", role: "developer", designation: "QA Automation Engineer", department: "QA & DevOps", phone: "+1 (415) 555-0108", joiningDate: monthsAgo(11, 22) },
+    { name: "Vikram Sen", email: "vikram@BEESIDE.io", role: "developer", designation: "Cloud & DevOps Engineer", department: "QA & DevOps", phone: "+1 (415) 555-0109", joiningDate: monthsAgo(9, 14) },
+    { name: "Sofia Alvarez", email: "sofia@BEESIDE.io", role: "manager", designation: "Delivery Lead", department: "Delivery", phone: "+1 (415) 555-0110", joiningDate: monthsAgo(16, 4) },
   ];
 
   const employees = [];
@@ -127,9 +127,9 @@ async function seedDatabase() {
       status: "In Progress",
       progress: 67,
       documents: [
-        { name: "Northstar_Architecture_Spec_v2.pdf", url: "https://agencyflow.example/docs/northstar-spec.pdf", size: "1.4 MB", clientVisible: true, uploadedBy: manager1._id },
-        { name: "Sprint_4_UAT_Release_Notes.pdf", url: "https://agencyflow.example/docs/sprint-4-notes.pdf", size: "620 KB", clientVisible: true, uploadedBy: dev1._id },
-        { name: "Internal_Load_Test_Notes.pdf", url: "https://agencyflow.example/docs/internal-load.pdf", size: "410 KB", clientVisible: false, uploadedBy: dev5._id },
+        { name: "Northstar_Architecture_Spec_v2.pdf", url: "https://BEESIDE.example/docs/northstar-spec.pdf", size: "1.4 MB", clientVisible: true, uploadedBy: manager1._id },
+        { name: "Sprint_4_UAT_Release_Notes.pdf", url: "https://BEESIDE.example/docs/sprint-4-notes.pdf", size: "620 KB", clientVisible: true, uploadedBy: dev1._id },
+        { name: "Internal_Load_Test_Notes.pdf", url: "https://BEESIDE.example/docs/internal-load.pdf", size: "410 KB", clientVisible: false, uploadedBy: dev5._id },
       ],
     },
     {
@@ -145,7 +145,7 @@ async function seedDatabase() {
       status: "Review",
       progress: 80,
       documents: [
-        { name: "Webhook_Integration_Guide.pdf", url: "https://agencyflow.example/docs/webhook-guide.pdf", size: "890 KB", clientVisible: true, uploadedBy: dev4._id },
+        { name: "Webhook_Integration_Guide.pdf", url: "https://BEESIDE.example/docs/webhook-guide.pdf", size: "890 KB", clientVisible: true, uploadedBy: dev4._id },
       ],
     },
     {
@@ -340,13 +340,13 @@ async function seedDatabase() {
     },
   ]);
 
-  console.log("\n✅ AgencyFlow demo database seeded successfully!");
+  console.log("\n✅ BEESIDE demo database seeded successfully!");
   console.log("   - 10 Employees + 1 Client Portal User");
   console.log("   - 10 Clients | 15 Leads | 8 Projects | 48 Milestones | 25 Tasks");
   console.log("\nDemo Login Credentials (Password for all: Password@123):");
-  console.log("   Admin:     admin@agencyflow.io");
-  console.log("   Manager:   manager@agencyflow.io");
-  console.log("   Developer: dev@agencyflow.io");
+  console.log("   Admin:     admin@BEESIDE.io");
+  console.log("   Manager:   manager@BEESIDE.io");
+  console.log("   Developer: dev@BEESIDE.io");
   console.log("   Client:    client@northstar.io\n");
 
   await mongoose.connection.close();

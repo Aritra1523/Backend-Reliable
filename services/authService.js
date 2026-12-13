@@ -71,8 +71,8 @@ export async function requestPasswordReset(email) {
   const resetUrl = `${env.CLIENT_URL}/reset-password?token=${rawToken}`;
   await sendEmail({
     to: user.email,
-    subject: "AgencyFlow Password Reset Request",
-    text: `Reset your AgencyFlow password within 30 minutes using this link: ${resetUrl}`,
+    subject: "BEESIDE Password Reset Request",
+    text: `Reset your BEESIDE password within 30 minutes using this link: ${resetUrl}`,
   });
 
   return { dispatched: true };

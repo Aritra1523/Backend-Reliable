@@ -51,7 +51,7 @@ if (env.NODE_ENV !== "test") {
 app.get("/api/health", (req, res) => {
   const dbState = mongoose.connection.readyState === 1 ? "connected" : "disconnected";
   res.status(200).json(
-    new ApiResponse(200, "AgencyFlow API is operational", {
+    new ApiResponse(200, "BEESIDE API is operational", {
       status: "ok",
       environment: env.NODE_ENV,
       database: dbState,
